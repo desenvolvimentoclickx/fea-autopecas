@@ -29,6 +29,7 @@
         <a href="#inicio">Início</a>
         <a href="#categorias">Categorias</a>
         <a href="#produtos">Produtos</a>
+        <a href="#catalogo">Catálogo</a>
         <a href="#sobre">Sobre Nós</a>
         <a href="#localizacao">Localização</a>
         <a href="https://www.instagram.com/fea_autopecas/" target="_blank" rel="noopener">Instagram</a>
@@ -207,6 +208,25 @@
       </div>
     </section>
 
+    <section class="section honeycomb" id="catalogo">
+      <div class="speed-line" aria-hidden="true"></div>
+      <div class="container">
+        <header class="section__head" data-aos="fade-up">
+          <h2>Catálogo de Peças</h2>
+          <p class="lead">Itens do estoque para consulta. O preço é confirmado no WhatsApp, conforme aplicação e disponibilidade.</p>
+        </header>
+        <div class="catalog-tools" data-aos="fade-up">
+          <label class="catalog-search">
+            <span>Buscar peça</span>
+            <input id="catalogSearch" type="search" placeholder="Código, peça ou veículo" autocomplete="off" />
+          </label>
+          <div class="catalog-filters" id="catalogFilters" role="group" aria-label="Filtrar por tipo"></div>
+        </div>
+        <p class="catalog-count" id="catalogCount"></p>
+        <div class="catalog-grid" id="catalogGrid"></div>
+      </div>
+    </section>
+
     <section class="section about" id="sobre">
       <div class="container about__grid">
         <div class="about__story" data-aos="fade-right">
@@ -290,6 +310,7 @@
 
   <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="js/catalog.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>
